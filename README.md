@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dilkash | Full Stack Developer Portfolio
 
 ## 🚀 Overview
@@ -39,3 +40,6 @@ Personal portfolio website showcasing my skills, projects, and experience as a F
 ```bash
 npm install -g vercel
 vercel
+=======
+# portfolio
+>>>>>>> d9709fc5bcec057613158e324211dd3f513f00d3
