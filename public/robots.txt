@@ -2,16 +2,5 @@
 User-agent: *
 Allow: /
 
-# Disallow sensitive folders
-Disallow: /assets/
-Disallow: /css/
-Disallow: /js/
-Disallow: /admin/
-Disallow: /config/
-Disallow: /private/
-
 # Sitemap location
-Sitemap: https://mddilkash.com/sitemap.xml
-
-# Crawl delay (be respectful)
-Crawl-delay: 
+Sitemap: https://portfolio-ashy-five-32.vercel.app/sitemap.xml
