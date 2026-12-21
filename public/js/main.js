@@ -91,6 +91,42 @@ if (sections.length && navLinks.length && !reducedMotion) {
   sections.forEach((section) => sectionObserver.observe(section));
 }
 
+const roles = ["MERN Stack Developer", "AI Engineer", "Full-Stack Developer", "Freelancer"];
+let roleIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+const roleEl = document.getElementById("roleText");
+
+function typeRole() {
+  if (!roleEl) return;
+  const current = roles[roleIndex];
+
+  if (isDeleting) {
+    charIndex--;
+    roleEl.textContent = current.substring(0, charIndex);
+    if (charIndex === 0) {
+      isDeleting = false;
+      roleIndex = (roleIndex + 1) % roles.length;
+      setTimeout(typeRole, 400);
+      return;
+    }
+    setTimeout(typeRole, 45);
+  } else {
+    charIndex++;
+    roleEl.textContent = current.substring(0, charIndex);
+    if (charIndex === current.length) {
+      isDeleting = true;
+      setTimeout(typeRole, 1800);
+      return;
+    }
+    setTimeout(typeRole, 85);
+  }
+}
+
+if (roleEl && !reducedMotion) {
+  setTimeout(typeRole, 600);
+}
+
 console.log('%cMd Dilkash | Full Stack Developer', 'font-size: 24px; font-weight: bold; color: #c4a5ff;');
 console.log('%cB.Tech IT @ RITEE | MERN Stack | AI Integration', 'font-size: 14px; color: #5eead4;');
 console.log('%cdilkash0114@gmail.com', 'font-size: 12px; color: #94a3b8;');

@@ -124,3 +124,5 @@
 @media(max-width:640px){.vision-hero{padding:60px 0}.section-vision{padding:60px 0 80px}.vision-box{padding:32px 24px}.vision-box:before{left:24px}}
 .project-info h3 a{color:inherit;text-decoration:none;transition:color .2s}
 .project-info h3 a:hover{color:var(--accent)}
+.hero-role .type-cursor{display:inline-block;margin-left:3px;color:var(--accent);font-weight:400;animation:blinkCursor .9s step-end infinite}
+@keyframes blinkCursor{0%,100%{opacity:1}50%{opacity:0}}
