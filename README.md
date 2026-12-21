@@ -33,4 +33,4 @@ Personal portfolio website showcasing my skills, projects, and experience as a F
 - 📊 Animated skill bars
 - 🔢 Counter animations
 - 📧 Contact form with feedback
-
+🔗 Live Portfolio: [portfolio-ashy-five-32.vercel.app](https://portfolio-ashy-five-32.vercel.app/)
