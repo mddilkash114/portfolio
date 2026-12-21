@@ -122,3 +122,5 @@
 .vision-content p:last-child{margin-bottom:0}
 .vision-content strong{color:var(--text);font-weight:600}
 @media(max-width:640px){.vision-hero{padding:60px 0}.section-vision{padding:60px 0 80px}.vision-box{padding:32px 24px}.vision-box:before{left:24px}}
+.project-info h3 a{color:inherit;text-decoration:none;transition:color .2s}
+.project-info h3 a:hover{color:var(--accent)}
