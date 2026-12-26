@@ -131,3 +131,7 @@ a.service-card:hover h3{color:var(--accent)}
 @keyframes blinkCursor{0%,100%{opacity:1}50%{opacity:0}}
 a.project-card{display:grid;color:inherit;text-decoration:none;cursor:pointer}
 article.project-card{cursor:default}
+.about-intro .about-lead{color:var(--muted);font-size:.96rem;line-height:1.85;margin:0 0 16px;text-align:center}
+.about-intro .about-lead:last-child{margin-bottom:0}
+.about-intro .about-lead strong{color:var(--text);font-weight:600}
+.company-intro .company-lead{border:none !important;padding:0 !important;text-align:center;color:#eef1f8;font-size:1.02rem;font-weight:500;line-height:1.8}
