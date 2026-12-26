@@ -128,3 +128,24 @@
 @keyframes blinkCursor{0%,100%{opacity:1}50%{opacity:0}}
 a.project-card{display:grid;color:inherit;text-decoration:none;cursor:pointer}
 article.project-card{cursor:default}
+.experience-left{display:flex;flex-direction:column;gap:24px}
+.experience-left .section-title{margin-bottom:0}
+.experience-left .experience-aside{margin-top:0}
+.experience-left .education-card{margin-top:0}
+.timeline{border-top:1px solid var(--line)}
+.timeline-entry{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:28px 0 30px;border-bottom:1px solid var(--line);transition:background .25s var(--ease),padding .25s var(--ease)}
+.timeline-entry:hover{padding-inline:12px;background:rgba(196,165,255,.03)}
+.timeline-date{color:#7d88a3;font:9px var(--mono);letter-spacing:.06em;padding-top:2px}
+.timeline-body{position:relative;padding-left:22px}
+.timeline-dot{position:absolute;top:6px;left:0;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 16px rgba(212,247,143,.6)}
+.timeline-body h3{margin:0 0 4px;font-size:1.05rem;font-weight:600;letter-spacing:-.02em}
+.timeline-org{margin:0 0 12px!important;color:var(--cyan)!important;font-size:.8rem!important;font-weight:500}
+.timeline-body p:last-child{color:#8e99b2;font-size:.82rem;line-height:1.85;margin:0}
+.focus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;border:none;background:transparent;border-radius:0;overflow:visible}
+.focus-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px 24px;transition:all .3s var(--ease);position:relative}
+.focus-card:hover{border-color:rgba(196,165,255,.4);transform:translateY(-4px);background:linear-gradient(135deg,rgba(196,165,255,.06),rgba(94,234,212,.03));box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.focus-index{display:inline-block;color:var(--accent);font:600 10px var(--mono);margin-bottom:14px;letter-spacing:.1em;text-shadow:0 0 10px rgba(212,247,143,.5)}
+.focus-card h3{font-size:1.05rem;font-weight:600;letter-spacing:-.02em;margin:0 0 10px;color:var(--text)}
+.focus-card p{color:var(--muted);font-size:.82rem;line-height:1.72;margin:0}
+@media(max-width:850px){.experience-layout{grid-template-columns:1fr;gap:36px}.timeline-entry{grid-template-columns:1fr;gap:10px;padding:23px 0}.timeline-body{padding-left:17px}}
+@media(max-width:640px){.focus-grid{grid-template-columns:1fr}.focus-card{padding:22px 20px}}
